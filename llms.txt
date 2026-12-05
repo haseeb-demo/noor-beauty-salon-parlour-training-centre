@@ -1,0 +1,9 @@
+# /Noor Beauty Salon, Parlour & Training Centre/
+
+Canonical Origin: https://haseeb-demo.github.io/noor-beauty-salon-parlour-training-centre
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/noor-beauty-salon-parlour-training-centre/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/noor-beauty-salon-parlour-training-centre/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/noor-beauty-salon-parlour-training-centre/robots.txt): Crawler rules and permissions.
